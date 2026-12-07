@@ -9,7 +9,7 @@ whether a downloadable build is available.
 
 **[Explore demos](#projects) · [Get gda](https://github.com/aigengame/godot-agent#installation) · [Explore skills](https://github.com/aigengame/skills#find-the-right-skill)**
 
-![Verdant grass and continuous shadows](gallery/verdant/evidence/shadow-after-2k.png)
+[![Verdant grass and continuous shadows](gallery/verdant/evidence/previews/shadow-continuity.webp)](gallery/verdant/evidence/shadow-after-2k.png)
 
 *Verdant / 青野 — a playable meadow with natural green grass. See the
 [shadow continuity study](gallery/verdant/evidence/SHADOW_FIX.md) for the rendering
@@ -18,21 +18,21 @@ decisions, visual comparisons, and measured tradeoffs.*
 <table>
   <tr>
     <td width="50%">
-      <a href="gallery/verdant/evidence/raw/shadow-fix/movement/crouch.png"><img src="gallery/verdant/evidence/raw/shadow-fix/movement/crouch.png" alt="Close view of curved grass blades, fixed roots, and ground shadows in Verdant" width="100%"></a>
+      <a href="gallery/verdant/evidence/raw/shadow-fix/movement/crouch.png"><img src="gallery/verdant/evidence/previews/grass-up-close.webp" alt="Close view of curved grass blades, fixed roots, and ground shadows in Verdant" width="100%"></a>
       <strong>Grass up close</strong><br>Curved blades, fixed roots, and ground shadows.
     </td>
     <td width="50%">
-      <a href="gallery/verdant/evidence/raw/migration/playtest/after-restart.png"><img src="gallery/verdant/evidence/raw/migration/playtest/after-restart.png" alt="Wide view along a meadow path toward distant hills in Verdant" width="100%"></a>
+      <a href="gallery/verdant/evidence/raw/migration/playtest/after-restart.png"><img src="gallery/verdant/evidence/previews/meadow-path.webp" alt="Wide view along a meadow path toward distant hills in Verdant" width="100%"></a>
       <strong>Across the meadow</strong><br>Walking paths, dense grass, and distant hills.
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="gallery/verdant/evidence/title-zh-2k.png"><img src="gallery/verdant/evidence/title-zh-2k.png" alt="Verdant main menu in Simplified Chinese, with language selection and exploration controls" width="100%"></a>
+      <a href="gallery/verdant/evidence/title-zh-2k.png"><img src="gallery/verdant/evidence/previews/chinese-main-menu.webp" alt="Verdant main menu in Simplified Chinese, with language selection and exploration controls" width="100%"></a>
       <strong>Chinese main menu</strong><br>Switch language, start exploring, or open the controls.
     </td>
     <td width="50%">
-      <a href="gallery/verdant/evidence/raw/display/final-settings-4k.png"><img src="gallery/verdant/evidence/raw/display/final-settings-4k.png" alt="Verdant settings menu in English showing 4K resolution, grass quality, wind, and volume" width="100%"></a>
+      <a href="gallery/verdant/evidence/raw/display/final-settings-4k.png"><img src="gallery/verdant/evidence/previews/english-settings.webp" alt="Verdant settings menu in English showing 4K resolution, grass quality, wind, and volume" width="100%"></a>
       <strong>English settings menu</strong><br>Adjust resolution, grass quality, wind, and volume.
     </td>
   </tr>
@@ -82,7 +82,7 @@ and [live route record](gallery/verdant/evidence/route-validation.json) connect
 tool use to observed behavior. Each demo retains original evidence and
 third-party notices alongside its source.
 
-Binary assets and screenshots use Git LFS. Install Git LFS before cloning, or run
+Project assets and full-resolution screenshots use Git LFS. Install Git LFS before cloning, or run
 `git lfs pull` in an existing clone. Open the selected demo's `project.godot`
 and run its documented commands from that demo's directory. The repository root
 owns the collection; local build outputs and engine caches are ignored.

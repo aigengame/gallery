@@ -15,7 +15,7 @@ supported. The target desktop resolutions are 2560×1440 and 3840×2160.
   and complete a short exploration route. UI scales to both target resolutions.
 - Author and validate with gda. Record observed tool feedback in docs/DOGFOODING.md.
 - Keep source, asset prompts, pipeline, and evidence, including original captures
-  and receipts. Binary assets and screenshots use Git LFS.
+  and receipts. Binary project assets and full-resolution screenshots use Git LFS.
 
 This directory is an independent project within Gallery. See the repository
 [context map](../../CONTEXT-MAP.md) for collection boundaries. The user's current
