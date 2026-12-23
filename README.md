@@ -7,13 +7,14 @@ Explore playable projects, source code, architecture, and recorded runtime
 evidence. Each demo states how to run it, where its evidence was captured, and
 whether a downloadable build is available.
 
-**[Explore demos](#projects) · [Get gda](https://github.com/aigengame/godot-agent#installation) · [Explore skills](https://github.com/aigengame/skills#find-the-right-skill)**
+**[Explore demos](#projects) · [Web showcase](https://aigengame.xyz/gallery/) ([中文](https://aigengame.xyz/zh/gallery/)) · [Get gda](https://github.com/aigengame/godot-agent#installation) · [Explore skills](https://github.com/aigengame/skills#find-the-right-skill)**
 
 [![Verdant grass and continuous shadows](gallery/verdant/evidence/previews/shadow-continuity.webp)](gallery/verdant/evidence/shadow-after-2k.png)
 
 *Verdant / 青野 — a playable meadow with natural green grass. See the
 [shadow continuity study](gallery/verdant/evidence/SHADOW_FIX.md) for the rendering
-decisions, visual comparisons, and measured tradeoffs.*
+decisions, visual comparisons, and measured tradeoffs, or inspect the interactive
+2K comparison on the [web showcase](https://aigengame.xyz/gallery/#showcase) ([中文](https://aigengame.xyz/zh/gallery/#showcase)).*
 
 <table>
   <tr>
@@ -87,7 +88,7 @@ Project assets and full-resolution screenshots use Git LFS. Install Git LFS befo
 and run its documented commands from that demo's directory. The repository root
 owns the collection; local build outputs and engine caches are ignored.
 
-See the [context map](CONTEXT-MAP.md) for project boundaries and contributor entry points.
+See the [context map](CONTEXT-MAP.md) for project boundaries, release notes guidance, and contributor entry points.
 
 ## License
 

@@ -31,6 +31,12 @@ Each directory under `gallery/` owns a complete domain project.
 - Original code, documentation, and assets use the root [MIT License](LICENSE).
   Keep third-party licenses and notices with their components. Any license copies
   shipped with a demo are derived from the root file and must stay identical.
+- No GitHub Release is published by default; each demo states in its guide and in
+  `README.md` whether a downloadable player build is available. When a GitHub
+  Release is cut for a demo or collection milestone, name the demo, validated
+  platform, and release audit receipt, and link to `https://aigengame.xyz/gallery/`
+  (plus `https://aigengame.xyz/zh/gallery/` in bilingual release notes) without
+  duplicating tool-support claims owned by `godot-agent` or `skills`.
 
 Add a row when another real demo is introduced. Its project guide owns its setup,
 platform support, and commands; this map owns only its scope and location.
